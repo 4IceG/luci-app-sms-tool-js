@@ -13,7 +13,7 @@ LUCI_DESCRIPTION:=LuCI JS interface for the sms-tool. The user interface support
 LUCI_PKGARCH:=all
 LUCI_DEPENDS:=+sms-tool +kmod-usb-serial +kmod-usb-serial-option +comgt
 PKG_VERSION:=2.0.43
-PKG_RELEASE:=20261019
+PKG_RELEASE:=20261227
 
 define Package/luci-app-sms-tool-js/conffiles
 /etc/config/sms_tool_js
